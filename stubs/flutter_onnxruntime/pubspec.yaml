@@ -1,0 +1,7 @@
+name: flutter_onnxruntime
+description: "An empty stand-in for flutter_onnxruntime in iPhone builds only (2026-12-16: download.onnxruntime.ai serves the wrong certificate, so Xcode cannot fetch ONNX Runtime). Pure Dart, no plugin: photo search says it is unavailable. apple_build.ps1 puts it in through pubspec_overrides.yaml for the apps in $OnnxStub; Android and Windows keep the real one."
+publish_to: 'none'
+version: 1.9.0
+
+environment:
+  sdk: ^3.5.0
