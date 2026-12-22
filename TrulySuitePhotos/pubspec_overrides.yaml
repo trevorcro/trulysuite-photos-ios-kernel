@@ -1,4 +1,4 @@
-﻿# Written by apple_build.ps1: ONNX Runtime left out of the iPhone build.
+# Written by apple_build.ps1: ONNX Runtime left out of the iPhone build.
 dependency_overrides:
   flutter_onnxruntime:
     path: ../stubs/flutter_onnxruntime
